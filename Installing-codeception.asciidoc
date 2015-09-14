@@ -1,0 +1,6 @@
+```bash 
+cd projects 
+php composer.phar require "codeception/codeception:*" 
+alias cept="./vendor/bin/codecept"
+cept bootstrap
+```
